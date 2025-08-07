@@ -89,7 +89,7 @@
 #### `--skip-boostrap-classloader`
 - default-value: true
 - required: False
-- description: Enables or Disables the usage of all transformers.
+- description: Allows/Disallows the transforming of essential classes before the puzzle's runtime starts.
 - examples:
    1. `--skip-boostrap-classloader={true|false}`
    2. `--skip-boostrap-classloader=false`
