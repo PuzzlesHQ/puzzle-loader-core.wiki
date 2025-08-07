@@ -1,8 +1,4 @@
-#### `--game-provider`
-- default-value: None
-- required: False
-- description: When used, this forces puzzle-loader-core to run your supplied game provider if it applies the the application & implements the [IGameProvider](https://github.com/PuzzlesHQ/puzzle-loader-core/blob/main/src/common/java/dev/puzzleshq/puzzleloader/loader/provider/game/IGameProvider.java) class.
-- example: `--game-provider="com.example.provider.game.YourGameProvider"`
+## Mod-Loading Arguments
 
 #### `--mod-folder`
 - default-value: "./pmods"
@@ -19,6 +15,14 @@
    2. `--mod-paths="path/to/your/Class.class"`
    3. `--mod-paths="path/to/your/Class.class;path/to/your/Jar.jar"` (Windows)
    4. `--mod-paths="path/to/your/Class.class:path/to/your/Jar.jar"` (Unix/Linux/MacOs)
+
+#### `--game-provider`
+- default-value: None
+- required: False
+- description: When used, this forces puzzle-loader-core to run your supplied game provider if it applies the the application & implements the [IGameProvider](https://github.com/PuzzlesHQ/puzzle-loader-core/blob/main/src/common/java/dev/puzzleshq/puzzleloader/loader/provider/game/IGameProvider.java) class.
+- example: `--game-provider="com.example.provider.game.YourGameProvider"`
+
+## Transformer arguments.
 
 #### `--do-title-transformer`
 - default-value: true
@@ -38,10 +42,28 @@
    3. `--custom-title-formatter="Using a format string as a prefix %s"`
    4. `--custom-title-formatter="Fully Custom Title"`
 
+#### `--transformers-enabled`
+- default-value: true
+- required: False
+- description: Enables or Disables the usage of transformers (including mixins).
+- examples:
+   1. `--transformers-enabled={true|false}`
+   2. `--transformers-enabled=false`
+
+#### `--user-transformers-enabled`
+- default-value: true
+- required: False
+- description: Enables or Disables the usage of user made transformers, `--transformers-enabled` must be true. 
+- examples:
+   1. `--user-transformers-enabled={true|false}`
+   2. `--user-transformers-enabled=false`
+
+## Mixin Arugments
+
 #### `--mixins-enabled`
 - default-value: true
 - required: False
-- description: Enables or Disables the ability to Mix into classes using Mixins.
+- description: Enables or Disables the ability to Mix into classes using Mixins, `--transformers-enabled` must be true.
 - examples:
    1. `--mixins-enabled={true|false}`
    2. `--mixins-enabled=false`
@@ -63,3 +85,11 @@
 - examples:
    1. `--dump-transformed-classes={true|false}`
    2. `--dump-transformed-classes=true`
+
+#### `--skip-boostrap-classloader`
+- default-value: true
+- required: False
+- description: Enables or Disables the usage of all transformers.
+- examples:
+   1. `--skip-boostrap-classloader={true|false}`
+   2. `--skip-boostrap-classloader=false`
