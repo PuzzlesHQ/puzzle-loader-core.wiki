@@ -18,13 +18,15 @@
    1. `--mod-paths="path/to/your/Jar.jar"`
    2. `--mod-paths="path/to/your/Class.class"`
    3. `--mod-paths="path/to/your/Class.class;path/to/your/Jar.jar"` (Windows)
-   3. `--mod-paths="path/to/your/Class.class:path/to/your/Jar.jar"` (Unix/Linux/MacOs)
+   4. `--mod-paths="path/to/your/Class.class:path/to/your/Jar.jar"` (Unix/Linux/MacOs)
 
 #### `--do-title-transformer`
 - default-value: true
 - required: False
-- description: Enables or Disables the usage of the `custom-title-formatter`
-- example: `--do-title-transformer=false`
+- description: Enables or Disables the usage of the `custom-title-formatter`.
+- examples:
+   1. `--do-title-transformer={true|false}`
+   2. `--do-title-transformer=false`
 
 #### `--custom-title-formatter`
 - default-value: "Puzzle Loader %s"
@@ -39,5 +41,25 @@
 #### `--mixins-enabled`
 - default-value: true
 - required: False
-- description: Enables or Disables the ability to use Mixins
-- examples: `--mixins-enabled=false`
+- description: Enables or Disables the ability to Mix into classes using Mixins.
+- examples:
+   1. `--mixins-enabled={true|false}`
+   2. `--mixins-enabled=false`
+
+## Class-Loading Arugments
+
+#### `--allow-class-overrides`
+- default-value: false
+- required: False
+- description: Enables/Disables the ability to pull classes from a local directory named "class-overrides".
+- examples:
+   1. `--allow-class-overrides={true|false}`
+   2. `--allow-class-overrides=true`
+
+#### `--dump-transformed-classes`
+- default-value: false
+- required: False
+- description: Enables/Disables the dumping of classes that were transformed or mixed into by Mixins into a local directory named "class-transform-dump".
+- examples:
+   1. `--dump-transformed-classes={true|false}`
+   2. `--dump-transformed-classes=true`
