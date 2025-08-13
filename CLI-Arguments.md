@@ -87,6 +87,7 @@
    2. `--dump-transformed-classes=true`
 
 #### `--skip-boostrap-classloader`
+- **only for 0.1.8**
 - default-value: true
 - required: False
 - description: Allows/Disallows the transforming of essential classes before the puzzle's runtime starts.
