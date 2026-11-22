@@ -24,7 +24,7 @@
 
 ## Transformer arguments.
 
-#### `--do-title-transformer`
+#### `--do-title-transformer` (removed in 1.4.6)
 - default-value: true
 - required: False
 - description: Enables or Disables the usage of the `custom-title-formatter`.
@@ -32,7 +32,7 @@
    1. `--do-title-transformer={true|false}`
    2. `--do-title-transformer=false`
 
-#### `--custom-title-formatter`
+#### `--custom-title-formatter` (removed in 1.4.6)
 - default-value: "Puzzle Loader %s"
 - required: False
 - description: Allows the setting of a custom title, either replacing the original or gets used as a format string.
